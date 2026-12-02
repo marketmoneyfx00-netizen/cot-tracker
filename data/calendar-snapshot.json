@@ -1,6 +1,6 @@
 {
   "2026-11-30": {
-    "capturedAt": "2026-12-01T22:54:29.749Z",
+    "capturedAt": "2026-12-02T21:46:21.990Z",
     "events": [
       {
         "title": "MI Inflation Gauge m/m",
@@ -711,7 +711,7 @@
         "country": "USD",
         "date": "2026-12-03T10:30:00-05:00",
         "impact": "Low",
-        "forecast": "-21B",
+        "forecast": "-22B",
         "previous": "-24B"
       },
       {
