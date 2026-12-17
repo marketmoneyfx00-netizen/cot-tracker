@@ -1,6 +1,6 @@
 {
   "2026-12-14": {
-    "capturedAt": "2026-12-17T06:13:36.931Z",
+    "capturedAt": "2026-12-17T15:14:00.650Z",
     "events": [
       {
         "title": "Rightmove HPI m/m",
@@ -777,14 +777,6 @@
         "impact": "Low",
         "forecast": "-0.1%",
         "previous": "0.3%"
-      },
-      {
-        "title": "NHPI m/m",
-        "country": "CAD",
-        "date": "2026-12-17T08:30:00-05:00",
-        "impact": "Low",
-        "forecast": "-0.1%",
-        "previous": "-0.2%"
       },
       {
         "title": "RMPI m/m",
