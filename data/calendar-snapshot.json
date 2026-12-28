@@ -1,6 +1,6 @@
 {
   "2026-12-28": {
-    "capturedAt": "2026-12-28T07:02:25.084Z",
+    "capturedAt": "2026-12-28T19:15:41.475Z",
     "events": [
       {
         "title": "Bank Holiday",
@@ -33,6 +33,14 @@
         "impact": "Low",
         "forecast": "0.5%",
         "previous": "0.9%"
+      },
+      {
+        "title": "President Trump Speaks",
+        "country": "USD",
+        "date": "2026-12-28T09:30:00-05:00",
+        "impact": "Medium",
+        "forecast": "",
+        "previous": ""
       },
       {
         "title": "HPI m/m",
