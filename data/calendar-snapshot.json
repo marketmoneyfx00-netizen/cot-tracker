@@ -1,6 +1,6 @@
 {
   "2026-12-28": {
-    "capturedAt": "2026-12-29T12:52:06.823Z",
+    "capturedAt": "2026-12-29T22:17:02.904Z",
     "events": [
       {
         "title": "Bank Holiday",
@@ -119,7 +119,7 @@
         "country": "USD",
         "date": "2026-12-30T10:30:00-05:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "-0.5M",
         "previous": "0.8M"
       },
       {
